@@ -1745,10 +1745,10 @@ def build_bus_page(site: Site, tabs: list):
     path = "guide/bus/"
     secs = _routes_sections(site.bus) + routes_json_sections(site.routes_json)
     title = f"{site.label} 버스노선표 — 시내·마을버스 노선과 정류장 순서 | {site.label} 생활정보"
-    desc = (f"{site.label}을 지나는 시내·마을·광역버스 노선과 노선별 정류장 순서를 정리했습니다. "
+    desc = (f"{site.label}를 지나는 시내·마을·광역버스 노선과 노선별 정류장 순서를 정리했습니다. "
             f"공개자료에 첫차·막차 시각이 없어 정류장 순서와 방면을 싣고, 도착 시각은 실시간 도착에서 확인하도록 안내합니다.")
     h1 = f"{site.label} 버스노선표 — 시내·마을버스 노선·정류장"
-    lead = (f"{site.label}을 지나는 시내·마을·광역버스 노선과 노선별 정류장 순서입니다. "
+    lead = (f"{site.label}를 지나는 시내·마을·광역버스 노선과 노선별 정류장 순서입니다. "
             f"경기버스정보 공개자료(2026-12-12)의 정류장 순서·좌표를 그대로 옮겼고, "
             f"공개자료에 첫차·막차 시각이 없어 운행 시각은 싣지 않았습니다. 실시간 도착은 원본 사이트의 버스노선표에서 확인할 수 있습니다.")
     body = []
